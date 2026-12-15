@@ -1,0 +1,42 @@
+# Python byte-compiled and optimization artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Linter and test runner caches
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Dataset files - large CSV datasets must never be committed to git
+data/*
+!data/.gitkeep
+!app/sample_flows.csv
+
+# Model weights and serialized pipelines - binary models must not be committed to git
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.onnx
+models/
+checkpoints/
+
+# Jupyter / IPython notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+
+# Operating system metadata files
+.DS_Store
+Thumbs.db
+

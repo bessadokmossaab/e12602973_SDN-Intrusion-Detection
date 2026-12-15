@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "chronological_seed1",
+    "model": "Random Forest",
+    "window_length": 1,
+    "val_macro_f1_7_classes": 0.8814821689342959,
+    "test_macro_f1_7_classes_mean": 0.7182496818998129,
+    "test_macro_f1_7_classes_std": 0.0,
+    "test_macro_f1_mean_std": "0.7182 +/- 0.0000",
+    "bootstrap_ci_95": "[0.6827, 0.7471]",
+    "false_positive_rate": 0.0007267441860465116,
+    "test_macro_f1_all_8": 0.7534684716623362
+  },
+  {
+    "protocol": "chronological_seed1",
+    "model": "RF on windows",
+    "window_length": 5,
+    "val_macro_f1_7_classes": 0.8746517604903273,
+    "test_macro_f1_7_classes_mean": 0.6822189740285819,
+    "test_macro_f1_7_classes_std": 0.0,
+    "test_macro_f1_mean_std": "0.6822 +/- 0.0000",
+    "bootstrap_ci_95": "[0.6676, 0.6912]",
+    "false_positive_rate": 0.0008617903694926209,
+    "test_macro_f1_all_8": 0.5969416022750091
+  }
+]

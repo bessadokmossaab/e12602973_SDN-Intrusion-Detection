@@ -1,0 +1,410 @@
+{
+  "model_name": "Random Forest",
+  "window_length": 1,
+  "best_hyperparameters": {
+    "number_of_trees": 50,
+    "maximum_depth": 30,
+    "minimum_samples_per_leaf": 1,
+    "maximum_features": "sqrt"
+  },
+  "validation_macro_f1": 0.8712394901322125,
+  "validation_macro_f1_7_classes": 0.8712394901322125,
+  "test_macro_f1": 0.6422384120199423,
+  "test_macro_f1_all_8": 0.6422384120199423,
+  "test_macro_f1_without_u2r": 0.6900307126381756,
+  "test_macro_f1_7_classes": 0.6900307126381756,
+  "test_macro_f1_7_classes_mean": 0.6900307126381756,
+  "test_macro_f1_7_classes_std": 0.0,
+  "test_macro_f1_7_classes_seeds": [
+    0.6900307126381756
+  ],
+  "bootstrap_confidence_interval_95": [
+    0.6581332722283998,
+    0.7180456564084022
+  ],
+  "test_false_positive_rate": 0.0012458471760797341,
+  "per_class": {
+    "BFA": {
+      "precision": 0.17783985102420857,
+      "recall": 0.9794871794871794,
+      "f1_score": 0.30102442868400314,
+      "support": 195
+    },
+    "BOTNET": {
+      "precision": 0.6285714285714286,
+      "recall": 0.9166666666666666,
+      "f1_score": 0.7457627118644068,
+      "support": 24
+    },
+    "DDoS": {
+      "precision": 0.9495798319327731,
+      "recall": 0.9912280701754386,
+      "f1_score": 0.9699570815450643,
+      "support": 228
+    },
+    "DoS": {
+      "precision": 0.997228637413395,
+      "recall": 0.5721478733271499,
+      "f1_score": 0.7271196430074934,
+      "support": 7547
+    },
+    "Normal": {
+      "precision": 0.903880484825707,
+      "recall": 0.9987541528239202,
+      "f1_score": 0.9489519112207152,
+      "support": 9632
+    },
+    "Probe": {
+      "precision": 0.8088830255057168,
+      "recall": 0.9142147117296223,
+      "f1_score": 0.8583294447036864,
+      "support": 10060
+    },
+    "U2R": {
+      "precision": 0.18181818181818182,
+      "recall": 1.0,
+      "f1_score": 0.3076923076923077,
+      "support": 2
+    },
+    "Web-Attack": {
+      "precision": 0.4,
+      "recall": 0.21428571428571427,
+      "f1_score": 0.27906976744186046,
+      "support": 28
+    }
+  },
+  "confusion_matrix": {
+    "True_BFA": {
+      "Pred_BFA": 191,
+      "Pred_BOTNET": 0,
+      "Pred_DDoS": 0,
+      "Pred_DoS": 4,
+      "Pred_Normal": 0,
+      "Pred_Probe": 0,
+      "Pred_U2R": 0,
+      "Pred_Web-Attack": 0
+    },
+    "True_BOTNET": {
+      "Pred_BFA": 2,
+      "Pred_BOTNET": 22,
+      "Pred_DDoS": 0,
+      "Pred_DoS": 0,
+      "Pred_Normal": 0,
+      "Pred_Probe": 0,
+      "Pred_U2R": 0,
+      "Pred_Web-Attack": 0
+    },
+    "True_DDoS": {
+      "Pred_BFA": 0,
+      "Pred_BOTNET": 0,
+      "Pred_DDoS": 226,
+      "Pred_DoS": 0,
+      "Pred_Normal": 0,
+      "Pred_Probe": 2,
+      "Pred_U2R": 0,
+      "Pred_Web-Attack": 0
+    },
+    "True_DoS": {
+      "Pred_BFA": 23,
+      "Pred_BOTNET": 13,
+      "Pred_DDoS": 0,
+      "Pred_DoS": 4318,
+      "Pred_Normal": 1005,
+      "Pred_Probe": 2171,
+      "Pred_U2R": 9,
+      "Pred_Web-Attack": 8
+    },
+    "True_Normal": {
+      "Pred_BFA": 0,
+      "Pred_BOTNET": 0,
+      "Pred_DDoS": 12,
+      "Pred_DoS": 0,
+      "Pred_Normal": 9620,
+      "Pred_Probe": 0,
+      "Pred_U2R": 0,
+      "Pred_Web-Attack": 0
+    },
+    "True_Probe": {
+      "Pred_BFA": 844,
+      "Pred_BOTNET": 0,
+      "Pred_DDoS": 0,
+      "Pred_DoS": 8,
+      "Pred_Normal": 10,
+      "Pred_Probe": 9197,
+      "Pred_U2R": 0,
+      "Pred_Web-Attack": 1
+    },
+    "True_U2R": {
+      "Pred_BFA": 0,
+      "Pred_BOTNET": 0,
+      "Pred_DDoS": 0,
+      "Pred_DoS": 0,
+      "Pred_Normal": 0,
+      "Pred_Probe": 0,
+      "Pred_U2R": 2,
+      "Pred_Web-Attack": 0
+    },
+    "True_Web-Attack": {
+      "Pred_BFA": 14,
+      "Pred_BOTNET": 0,
+      "Pred_DDoS": 0,
+      "Pred_DoS": 0,
+      "Pred_Normal": 8,
+      "Pred_Probe": 0,
+      "Pred_U2R": 0,
+      "Pred_Web-Attack": 6
+    }
+  },
+  "validation_history": [
+    {
+      "index": 1,
+      "parameters": {
+        "number_of_trees": 30,
+        "maximum_depth": 10,
+        "minimum_samples_per_leaf": 1,
+        "maximum_features": "log2"
+      },
+      "validation_macro_f1_7_classes": 0.8258727433828393
+    },
+    {
+      "index": 2,
+      "parameters": {
+        "number_of_trees": 50,
+        "maximum_depth": null,
+        "minimum_samples_per_leaf": 4,
+        "maximum_features": "log2"
+      },
+      "validation_macro_f1_7_classes": 0.8308312539817679
+    },
+    {
+      "index": 3,
+      "parameters": {
+        "number_of_trees": 50,
+        "maximum_depth": 30,
+        "minimum_samples_per_leaf": 1,
+        "maximum_features": "sqrt"
+      },
+      "validation_macro_f1_7_classes": 0.8712394901322125
+    },
+    {
+      "index": 4,
+      "parameters": {
+        "number_of_trees": 100,
+        "maximum_depth": null,
+        "minimum_samples_per_leaf": 8,
+        "maximum_features": "log2"
+      },
+      "validation_macro_f1_7_classes": 0.8268782042627467
+    },
+    {
+      "index": 5,
+      "parameters": {
+        "number_of_trees": 100,
+        "maximum_depth": 30,
+        "minimum_samples_per_leaf": 4,
+        "maximum_features": "sqrt"
+      },
+      "validation_macro_f1_7_classes": 0.8339374692900873
+    },
+    {
+      "index": 6,
+      "parameters": {
+        "number_of_trees": 30,
+        "maximum_depth": 20,
+        "minimum_samples_per_leaf": 8,
+        "maximum_features": "log2"
+      },
+      "validation_macro_f1_7_classes": 0.8250896128512053
+    },
+    {
+      "index": 7,
+      "parameters": {
+        "number_of_trees": 100,
+        "maximum_depth": 25,
+        "minimum_samples_per_leaf": 2,
+        "maximum_features": "sqrt"
+      },
+      "validation_macro_f1_7_classes": 0.8528697533216425
+    },
+    {
+      "index": 8,
+      "parameters": {
+        "number_of_trees": 50,
+        "maximum_depth": 15,
+        "minimum_samples_per_leaf": 1,
+        "maximum_features": "sqrt"
+      },
+      "validation_macro_f1_7_classes": 0.8508698659124924
+    },
+    {
+      "index": 9,
+      "parameters": {
+        "number_of_trees": 75,
+        "maximum_depth": 15,
+        "minimum_samples_per_leaf": 2,
+        "maximum_features": "log2"
+      },
+      "validation_macro_f1_7_classes": 0.8411288902285287
+    },
+    {
+      "index": 10,
+      "parameters": {
+        "number_of_trees": 50,
+        "maximum_depth": 25,
+        "minimum_samples_per_leaf": 8,
+        "maximum_features": "log2"
+      },
+      "validation_macro_f1_7_classes": 0.8258152336305253
+    },
+    {
+      "index": 11,
+      "parameters": {
+        "number_of_trees": 75,
+        "maximum_depth": 20,
+        "minimum_samples_per_leaf": 8,
+        "maximum_features": "sqrt"
+      },
+      "validation_macro_f1_7_classes": 0.8244462604168279
+    },
+    {
+      "index": 12,
+      "parameters": {
+        "number_of_trees": 100,
+        "maximum_depth": null,
+        "minimum_samples_per_leaf": 8,
+        "maximum_features": "sqrt"
+      },
+      "validation_macro_f1_7_classes": 0.8254857780612904
+    },
+    {
+      "index": 13,
+      "parameters": {
+        "number_of_trees": 100,
+        "maximum_depth": 20,
+        "minimum_samples_per_leaf": 8,
+        "maximum_features": "log2"
+      },
+      "validation_macro_f1_7_classes": 0.8256099896161034
+    },
+    {
+      "index": 14,
+      "parameters": {
+        "number_of_trees": 100,
+        "maximum_depth": 25,
+        "minimum_samples_per_leaf": 4,
+        "maximum_features": "log2"
+      },
+      "validation_macro_f1_7_classes": 0.8331311368196678
+    },
+    {
+      "index": 15,
+      "parameters": {
+        "number_of_trees": 100,
+        "maximum_depth": null,
+        "minimum_samples_per_leaf": 2,
+        "maximum_features": "log2"
+      },
+      "validation_macro_f1_7_classes": 0.858937361884717
+    },
+    {
+      "index": 16,
+      "parameters": {
+        "number_of_trees": 50,
+        "maximum_depth": 30,
+        "minimum_samples_per_leaf": 4,
+        "maximum_features": "log2"
+      },
+      "validation_macro_f1_7_classes": 0.8316896995209381
+    },
+    {
+      "index": 17,
+      "parameters": {
+        "number_of_trees": 75,
+        "maximum_depth": 20,
+        "minimum_samples_per_leaf": 8,
+        "maximum_features": "log2"
+      },
+      "validation_macro_f1_7_classes": 0.8202608050051928
+    },
+    {
+      "index": 18,
+      "parameters": {
+        "number_of_trees": 50,
+        "maximum_depth": 25,
+        "minimum_samples_per_leaf": 4,
+        "maximum_features": "sqrt"
+      },
+      "validation_macro_f1_7_classes": 0.8337006045971826
+    },
+    {
+      "index": 19,
+      "parameters": {
+        "number_of_trees": 75,
+        "maximum_depth": null,
+        "minimum_samples_per_leaf": 1,
+        "maximum_features": "sqrt"
+      },
+      "validation_macro_f1_7_classes": 0.868439427240748
+    },
+    {
+      "index": 20,
+      "parameters": {
+        "number_of_trees": 50,
+        "maximum_depth": null,
+        "minimum_samples_per_leaf": 1,
+        "maximum_features": "sqrt"
+      },
+      "validation_macro_f1_7_classes": 0.8692053224430785
+    },
+    {
+      "index": 21,
+      "parameters": {
+        "number_of_trees": 75,
+        "maximum_depth": 15,
+        "minimum_samples_per_leaf": 2,
+        "maximum_features": "sqrt"
+      },
+      "validation_macro_f1_7_classes": 0.8410075618094853
+    },
+    {
+      "index": 22,
+      "parameters": {
+        "number_of_trees": 100,
+        "maximum_depth": null,
+        "minimum_samples_per_leaf": 1,
+        "maximum_features": "sqrt"
+      },
+      "validation_macro_f1_7_classes": 0.8700162784189679
+    },
+    {
+      "index": 23,
+      "parameters": {
+        "number_of_trees": 75,
+        "maximum_depth": 20,
+        "minimum_samples_per_leaf": 2,
+        "maximum_features": "sqrt"
+      },
+      "validation_macro_f1_7_classes": 0.8438004997478966
+    },
+    {
+      "index": 24,
+      "parameters": {
+        "number_of_trees": 30,
+        "maximum_depth": 10,
+        "minimum_samples_per_leaf": 1,
+        "maximum_features": "sqrt"
+      },
+      "validation_macro_f1_7_classes": 0.8664223689276421
+    },
+    {
+      "index": 25,
+      "parameters": {
+        "number_of_trees": 30,
+        "maximum_depth": 25,
+        "minimum_samples_per_leaf": 1,
+        "maximum_features": "sqrt"
+      },
+      "validation_macro_f1_7_classes": 0.8669076251010553
+    }
+  ]
+}

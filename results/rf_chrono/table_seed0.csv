@@ -1,0 +1,3 @@
+protocol,model,window_length,val_macro_f1_7_classes,test_macro_f1_7_classes_mean,test_macro_f1_7_classes_std,test_macro_f1_mean_std,bootstrap_ci_95,false_positive_rate,test_macro_f1_all_8
+chronological_seed0,Random Forest,1,0.883555765201843,0.6502391355174734,0.0,0.6502 +/- 0.0000,"[0.6164, 0.6814]",0.0011420265780730898,0.5983710082836715
+chronological_seed0,RF on windows,5,0.8930550009295517,0.6960724761281709,0.0,0.6961 +/- 0.0000,"[0.6916, 0.7006]",0.0008617903694926209,0.6090634166121496

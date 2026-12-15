@@ -1,0 +1,38 @@
+[
+  {
+    "protocol": "blocked_seed2",
+    "model": "Random Forest",
+    "window_length": 1,
+    "val_macro_f1_7_classes": 0.9660480187892986,
+    "test_macro_f1_7_classes_mean": 0.8942141531573198,
+    "test_macro_f1_7_classes_std": 0.0,
+    "test_macro_f1_mean_std": "0.8942 +/- 0.0000",
+    "bootstrap_ci_95": "[0.8694, 0.9170]",
+    "false_positive_rate": 0.0003114294612270321,
+    "test_macro_f1_all_8": 0.9074373840126548
+  },
+  {
+    "protocol": "blocked_seed2",
+    "model": "RF on windows",
+    "window_length": 5,
+    "val_macro_f1_7_classes": 0.9965961114457306,
+    "test_macro_f1_7_classes_mean": 0.8975272671725628,
+    "test_macro_f1_7_classes_std": 0.0,
+    "test_macro_f1_mean_std": "0.8975 +/- 0.0000",
+    "bootstrap_ci_95": "[0.8713, 0.9216]",
+    "false_positive_rate": 0.0,
+    "test_macro_f1_all_8": 0.7853363587759925
+  },
+  {
+    "protocol": "blocked_seed2",
+    "model": "RF on windows",
+    "window_length": 10,
+    "val_macro_f1_7_classes": 0.9990283547937633,
+    "test_macro_f1_7_classes_mean": 0.8995425820304666,
+    "test_macro_f1_7_classes_std": 0.0,
+    "test_macro_f1_mean_std": "0.8995 +/- 0.0000",
+    "bootstrap_ci_95": "[0.8721, 0.9248]",
+    "false_positive_rate": 0.0,
+    "test_macro_f1_all_8": 0.7870997592766582
+  }
+]
